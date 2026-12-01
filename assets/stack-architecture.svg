@@ -1,119 +1,168 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 225" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 265" width="100%" height="100%">
   <defs>
     <linearGradient id="stBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16" />
-      <stop offset="100%" stop-color="#0F172A" />
+      <stop offset="0%" stop-color="#060814" />
+      <stop offset="50%" stop-color="#0C1024" />
+      <stop offset="100%" stop-color="#150F2E" />
     </linearGradient>
-    <linearGradient id="beamCyan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15" />
-      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.15" />
+    <linearGradient id="neonTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#EC4899" />
     </linearGradient>
+    <filter id="glowS" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
     <style>
       .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
       .kicker { font-size: 9.5px; font-weight: 700; letter-spacing: 1.8px; }
-      .title { font-size: 16px; font-weight: 700; fill: #F8FAFC; }
-      .chip-t { font-size: 10.5px; font-weight: 600; fill: #CBD5E1; }
-      .wire {
-        stroke-dasharray: 6 6;
-        animation: flow 1.5s linear infinite;
-      }
-      @keyframes flow { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+      .title { font-size: 16.5px; font-weight: 800; fill: #FFFFFF; }
+      .chip { font-size: 10.5px; font-weight: 600; fill: #E2E8F0; }
+      .wire { stroke-dasharray: 6 6; animation: flowW 1.3s linear infinite; }
+      @keyframes flowW { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="998" height="223" rx="16" fill="url(#stBg)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="1" y="1" width="998" height="263" rx="18" fill="url(#stBg)" stroke="#26204A" stroke-width="1.5" />
 
-  <!-- Connecting Animated Bus Wires -->
-  <line class="wire" x1="316" y1="112" x2="348" y2="112" stroke="#38BDF8" stroke-width="2" />
-  <line class="wire" x1="652" y1="112" x2="684" y2="112" stroke="#818CF8" stroke-width="2" />
+  <!-- Illuminated PCB Circuit Traces connecting all 3 Layers -->
+  <path class="wire" d="M 314 96 L 348 96" fill="none" stroke="#00F0FF" stroke-width="2" />
+  <path class="wire" d="M 314 146 L 348 146" fill="none" stroke="#EC4899" stroke-width="1.6" stroke-opacity="0.75" />
+  <path class="wire" d="M 652 96 L 686 96" fill="none" stroke="#A855F7" stroke-width="2" />
+  <path class="wire" d="M 652 146 L 686 146" fill="none" stroke="#10F5A0" stroke-width="1.6" stroke-opacity="0.75" />
 
-  <circle r="3.5" fill="#38BDF8">
-    <animateMotion dur="1.4s" repeatCount="indefinite" path="M 316 112 L 348 112" />
+  <!-- Bottom Return Backbone Bus -->
+  <path class="wire" d="M 167 216 L 167 238 L 833 238 L 833 216" fill="none" stroke="url(#neonTop)" stroke-width="1.8" stroke-opacity="0.75" />
+  <line x1="500" y1="216" x2="500" y2="238" stroke="#A855F7" stroke-width="1.8" stroke-opacity="0.75" />
+
+  <!-- Glowing Energy Pulses along PCB Buses -->
+  <circle r="3.5" fill="#00F0FF" filter="url(#glowS)">
+    <animateMotion dur="1.3s" repeatCount="indefinite" path="M 314 96 L 348 96" />
   </circle>
-  <circle r="3.5" fill="#A855F7">
-    <animateMotion dur="1.4s" begin="0.5s" repeatCount="indefinite" path="M 652 112 L 684 112" />
+  <circle r="3.5" fill="#A855F7" filter="url(#glowS)">
+    <animateMotion dur="1.3s" begin="0.3s" repeatCount="indefinite" path="M 652 96 L 686 96" />
+  </circle>
+  <circle r="3.8" fill="#00F0FF" filter="url(#glowS)">
+    <animateMotion dur="3.8s" repeatCount="indefinite" path="M 167 216 L 167 238 L 833 238 L 833 216" />
+  </circle>
+  <circle r="3.5" fill="#EC4899" filter="url(#glowS)">
+    <animateMotion dur="3.8s" begin="1.9s" repeatCount="indefinite" path="M 833 216 L 833 238 L 167 238 L 167 216" />
   </circle>
 
-  <!-- COLUMN 1: FRONTEND & UI -->
-  <g transform="translate(20, 20)">
-    <rect width="296" height="185" rx="12" fill="#0D1117" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" />
-    <rect x="0" y="0" width="296" height="3" rx="1.5" fill="#38BDF8" fill-opacity="0.7" />
-    <text x="18" y="28" class="mono kicker" fill="#38BDF8">LAYER 01 · INTERFACE</text>
-    <text x="18" y="50" class="sans title">Frontend &amp; Design Systems</text>
+  <!-- LAYER 01: FRONTEND & MOTION UI -->
+  <g transform="translate(18, 20)">
+    <rect width="296" height="196" rx="14" fill="#0A0D1E" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="296" height="3" rx="1.5" fill="#00F0FF" filter="url(#glowS)" />
+    <text x="18" y="30" class="mono kicker" fill="#00F0FF">01 · CLIENT &amp; MOTION UI</text>
+    <text x="18" y="53" class="sans title">Frontend Engineering</text>
 
     <!-- Chips Row 1 -->
-    <rect x="18" y="68" width="84" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="60" y="85" text-anchor="middle" class="mono chip-t">React 18</text>
-    <rect x="108" y="68" width="92" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="154" y="85" text-anchor="middle" class="mono chip-t">TypeScript</text>
-    <rect x="206" y="68" width="72" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="242" y="85" text-anchor="middle" class="mono chip-t">Vite</text>
+    <rect x="18" y="72" width="84" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="29" cy="85.5" r="3" fill="#00F0FF" />
+    <text x="64" y="89" text-anchor="middle" class="mono chip">React 18</text>
+
+    <rect x="108" y="72" width="96" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="119" cy="85.5" r="3" fill="#38BDF8" />
+    <text x="160" y="89" text-anchor="middle" class="mono chip">TypeScript</text>
+
+    <rect x="210" y="72" width="68" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="221" cy="85.5" r="3" fill="#A855F7" />
+    <text x="249" y="89" text-anchor="middle" class="mono chip">Vite</text>
 
     <!-- Chips Row 2 -->
-    <rect x="18" y="102" width="90" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="63" y="119" text-anchor="middle" class="mono chip-t">JavaScript</text>
-    <rect x="114" y="102" width="76" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="152" y="119" text-anchor="middle" class="mono chip-t">HTML5</text>
-    <rect x="196" y="102" width="82" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="237" y="119" text-anchor="middle" class="mono chip-t">CSS3 / SVG</text>
+    <rect x="18" y="107" width="94" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="29" cy="120.5" r="3" fill="#FBBF24" />
+    <text x="69" y="124" text-anchor="middle" class="mono chip">JavaScript</text>
 
-    <!-- Bottom Caption -->
-    <text x="18" y="160" class="mono" font-size="9.5" fill="#64748B">SPAs · Responsive UI · Motion Graphics</text>
+    <rect x="118" y="107" width="72" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="129" cy="120.5" r="3" fill="#FB7185" />
+    <text x="158" y="124" text-anchor="middle" class="mono chip">HTML5</text>
+
+    <rect x="196" y="107" width="82" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="207" cy="120.5" r="3" fill="#EC4899" />
+    <text x="242" y="124" text-anchor="middle" class="mono chip">CSS / SVG</text>
+
+    <text x="18" y="168" class="mono" font-size="9.5" fill="#94A3B8">Design Systems · SPAs · 60fps Motion</text>
   </g>
 
-  <!-- COLUMN 2: BACKEND & APIS -->
+  <!-- LAYER 02: BACKEND & SERVICES -->
   <g transform="translate(348, 20)">
-    <rect width="304" height="185" rx="12" fill="#0D1117" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.2" />
-    <rect x="0" y="0" width="304" height="3" rx="1.5" fill="#818CF8" fill-opacity="0.7" />
-    <text x="18" y="28" class="mono kicker" fill="#818CF8">LAYER 02 · SERVICES</text>
-    <text x="18" y="50" class="sans title">Backend &amp; API Architecture</text>
+    <rect width="304" height="196" rx="14" fill="#0A0D1E" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="304" height="3" rx="1.5" fill="#A855F7" filter="url(#glowS)" />
+    <text x="18" y="30" class="mono kicker" fill="#C084FC">02 · SERVICES &amp; ARCHITECTURE</text>
+    <text x="18" y="53" class="sans title">Backend &amp; REST APIs</text>
 
     <!-- Chips Row 1 -->
-    <rect x="18" y="68" width="84" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="60" y="85" text-anchor="middle" class="mono chip-t">FastAPI</text>
-    <rect x="108" y="68" width="84" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="150" y="85" text-anchor="middle" class="mono chip-t">Node.js</text>
-    <rect x="198" y="68" width="88" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="242" y="85" text-anchor="middle" class="mono chip-t">Express</text>
+    <rect x="18" y="72" width="84" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="29" cy="85.5" r="3" fill="#10F5A0" />
+    <text x="64" y="89" text-anchor="middle" class="mono chip">FastAPI</text>
+
+    <rect x="108" y="72" width="84" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="119" cy="85.5" r="3" fill="#34D399" />
+    <text x="154" y="89" text-anchor="middle" class="mono chip">Node.js</text>
+
+    <rect x="198" y="72" width="88" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="209" cy="85.5" r="3" fill="#C084FC" />
+    <text x="246" y="89" text-anchor="middle" class="mono chip">Express</text>
 
     <!-- Chips Row 2 -->
-    <rect x="18" y="102" width="76" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="56" y="119" text-anchor="middle" class="mono chip-t">Python</text>
-    <rect x="100" y="102" width="60" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="130" y="119" text-anchor="middle" class="mono chip-t">Java</text>
-    <rect x="166" y="102" width="54" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="193" y="119" text-anchor="middle" class="mono chip-t">C#</text>
-    <rect x="226" y="102" width="60" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="256" y="119" text-anchor="middle" class="mono chip-t">PHP</text>
+    <rect x="18" y="107" width="76" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="29" cy="120.5" r="3" fill="#38BDF8" />
+    <text x="60" y="124" text-anchor="middle" class="mono chip">Python</text>
 
-    <text x="18" y="160" class="mono" font-size="9.5" fill="#64748B">REST / SOA · JWT Auth · Clean Patterns</text>
+    <rect x="100" y="107" width="60" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <text x="130" y="124" text-anchor="middle" class="mono chip">Java</text>
+
+    <rect x="166" y="107" width="54" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <text x="193" y="124" text-anchor="middle" class="mono chip">C#</text>
+
+    <rect x="226" y="107" width="60" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <text x="256" y="124" text-anchor="middle" class="mono chip">PHP</text>
+
+    <text x="18" y="168" class="mono" font-size="9.5" fill="#94A3B8">REST / SOA · JWT Security · Patterns</text>
   </g>
 
-  <!-- COLUMN 3: DATA, AI & DEVOPS -->
-  <g transform="translate(684, 20)">
-    <rect width="296" height="185" rx="12" fill="#0D1117" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2" />
-    <rect x="0" y="0" width="296" height="3" rx="1.5" fill="#34D399" fill-opacity="0.7" />
-    <text x="18" y="28" class="mono kicker" fill="#34D399">LAYER 03 · DATA, AI &amp; CLOUD</text>
-    <text x="18" y="50" class="sans title">Intelligence &amp; Infrastructure</text>
+  <!-- LAYER 03: DATA, AI & CLOUD -->
+  <g transform="translate(686, 20)">
+    <rect width="296" height="196" rx="14" fill="#0A0D1E" stroke="#10F5A0" stroke-opacity="0.45" stroke-width="1.2" />
+    <rect x="0" y="0" width="296" height="3" rx="1.5" fill="#10F5A0" filter="url(#glowS)" />
+    <text x="18" y="30" class="mono kicker" fill="#10F5A0">03 · DATA, AI &amp; DEVOPS</text>
+    <text x="18" y="53" class="sans title">Intelligence &amp; Cloud</text>
 
     <!-- Chips Row 1 -->
-    <rect x="18" y="68" width="90" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="63" y="85" text-anchor="middle" class="mono chip-t">PostgreSQL</text>
-    <rect x="114" y="68" width="78" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="153" y="85" text-anchor="middle" class="mono chip-t">MongoDB</text>
-    <rect x="198" y="68" width="80" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="238" y="85" text-anchor="middle" class="mono chip-t">SQL/MySQL</text>
+    <rect x="18" y="72" width="96" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="29" cy="85.5" r="3" fill="#38BDF8" />
+    <text x="70" y="89" text-anchor="middle" class="mono chip">PostgreSQL</text>
+
+    <rect x="120" y="72" width="84" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="131" cy="85.5" r="3" fill="#10F5A0" />
+    <text x="166" y="89" text-anchor="middle" class="mono chip">MongoDB</text>
+
+    <rect x="210" y="72" width="68" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <text x="244" y="89" text-anchor="middle" class="mono chip">SQL</text>
 
     <!-- Chips Row 2 -->
-    <rect x="18" y="102" width="74" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="55" y="119" text-anchor="middle" class="mono chip-t">OpenCV</text>
-    <rect x="98" y="102" width="94" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="145" y="119" text-anchor="middle" class="mono chip-t">scikit-learn</text>
-    <rect x="198" y="102" width="80" height="26" rx="6" fill="#111827" stroke="#1E293B" />
-    <text x="238" y="119" text-anchor="middle" class="mono chip-t">Docker</text>
+    <rect x="18" y="107" width="80" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="29" cy="120.5" r="3" fill="#A855F7" />
+    <text x="62" y="124" text-anchor="middle" class="mono chip">OpenCV</text>
 
-    <text x="18" y="160" class="mono" font-size="9.5" fill="#64748B">ESP32-CAM · Vercel · Netlify · Git CI/CD</text>
+    <rect x="104" y="107" width="92" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="115" cy="120.5" r="3" fill="#FBBF24" />
+    <text x="154" y="124" text-anchor="middle" class="mono chip">sklearn</text>
+
+    <rect x="202" y="107" width="76" height="27" rx="7" fill="#111630" stroke="#1E293B" />
+    <circle cx="213" cy="120.5" r="3" fill="#00F0FF" />
+    <text x="244" y="124" text-anchor="middle" class="mono chip">Docker</text>
+
+    <text x="18" y="168" class="mono" font-size="9.5" fill="#94A3B8">ESP32-CAM · Vercel · Netlify · CI/CD</text>
   </g>
+
+  <!-- Center Bus Status Badge -->
+  <rect x="412" y="228" width="176" height="20" rx="10" fill="#0A0D1E" stroke="#2E2656" stroke-width="1" />
+  <text x="500" y="241" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="1.2" fill="#C084FC">UNIFIED DATA BUS · ACTIVE</text>
 </svg>

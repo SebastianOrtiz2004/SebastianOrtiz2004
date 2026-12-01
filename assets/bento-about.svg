@@ -1,144 +1,207 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 365" width="100%" height="100%">
   <defs>
-    <linearGradient id="bCard" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0D1117" />
-      <stop offset="100%" stop-color="#0F172A" />
+    <linearGradient id="cardDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070917" />
+      <stop offset="55%" stop-color="#0C1024" />
+      <stop offset="100%" stop-color="#140F2D" />
     </linearGradient>
-    <linearGradient id="meterCyan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7" />
-      <stop offset="100%" stop-color="#38BDF8" />
+
+    <linearGradient id="neonAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#EC4899" />
     </linearGradient>
-    <linearGradient id="meterIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4F46E5" />
-      <stop offset="100%" stop-color="#818CF8" />
+
+    <linearGradient id="radarPoly" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.38" />
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.35" />
     </linearGradient>
-    <linearGradient id="meterViolet" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C3AED" />
-      <stop offset="100%" stop-color="#C084FC" />
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.42" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="meterEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#059669" />
-      <stop offset="100%" stop-color="#34D399" />
-    </linearGradient>
+
+    <filter id="glowB" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.8" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
     <style>
       .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
       .code { font-size: 12.2px; }
       .ln { fill: #475569; }
-      .kw { fill: #C084FC; }
-      .ty { fill: #F59E0B; }
-      .key { fill: #7DD3FC; }
-      .str { fill: #34D399; }
-      .bool { fill: #F472B6; font-weight: 700; }
+      .kw { fill: #F472B6; }
+      .ty { fill: #FBBF24; }
+      .key { fill: #00F0FF; }
+      .str { fill: #10F5A0; }
+      .bool { fill: #C084FC; font-weight: 700; }
       .tx { fill: #E2E8F0; }
-      .eyebrow { font-size: 10px; font-weight: 700; letter-spacing: 1.8px; fill: #38BDF8; }
-      .lbl { font-size: 11.5px; font-weight: 600; fill: #E2E8F0; }
-      .pct { font-size: 10.5px; font-weight: 700; fill: #94A3B8; }
-      .node-txt { font-size: 10px; font-weight: 700; fill: #F8FAFC; }
-      .node-sub { font-size: 8.5px; fill: #94A3B8; }
+      .kicker { font-size: 9.8px; font-weight: 700; letter-spacing: 1.8px; fill: #00F0FF; }
+      .rlbl { font-size: 9.2px; font-weight: 700; letter-spacing: 0.8px; fill: #CBD5E1; }
+      .ntxt { font-size: 9.8px; font-weight: 800; fill: #FFFFFF; }
+      .nsub { font-size: 8.2px; fill: #94A3B8; }
 
-      .blink { animation: blinkCur 1s steps(2, start) infinite; }
-      .flow-dash {
-        stroke-dasharray: 6 6;
-        animation: dashMove 1.2s linear infinite;
+      .blink { animation: bl 1s steps(2, start) infinite; }
+      .active-line { animation: moveLine 6s ease-in-out infinite; }
+      .radar-sweep {
+        transform-origin: 798px 124px;
+        animation: spinSweep 5.5s linear infinite;
       }
-      .glow-node { animation: nodePulse 2.8s ease-in-out infinite; }
-      .m1 { transform-origin: 620px 60px; animation: growBar 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
-      .m2 { transform-origin: 620px 96px; animation: growBar 1.9s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
-      .m3 { transform-origin: 620px 132px; animation: growBar 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
-      .m4 { transform-origin: 620px 168px; animation: growBar 2.5s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .radar-shape {
+        transform-origin: 798px 124px;
+        animation: breathe 4s ease-in-out infinite;
+      }
+      .wire-f { stroke-dasharray: 5 5; animation: dashF 1.2s linear infinite; }
+      .wire-r { stroke-dasharray: 5 5; animation: dashR 1.4s linear infinite; }
+      .led { animation: ledPulse 2.4s ease-in-out infinite; }
 
-      @keyframes blinkCur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-      @keyframes dashMove { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
-      @keyframes nodePulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-      @keyframes growBar { from { transform: scaleX(0.15); } to { transform: scaleX(1); } }
+      @keyframes bl { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes moveLine {
+        0%, 100% { transform: translateY(0px); }
+        25% { transform: translateY(48px); }
+        50% { transform: translateY(96px); }
+        75% { transform: translateY(144px); }
+      }
+      @keyframes spinSweep { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes breathe { 0%, 100% { transform: scale(0.97); } 50% { transform: scale(1.03); } }
+      @keyframes dashF { from { stroke-dashoffset: 20; } to { stroke-dashoffset: 0; } }
+      @keyframes dashR { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 20; } }
+      @keyframes ledPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
     </style>
   </defs>
 
-  <!-- LEFT BENTO CARD: TypeScript Profile Module -->
+  <!-- LEFT CARD: Cursor/VSCode TypeScript Profile Editor -->
   <g>
-    <rect x="1" y="1" width="582" height="328" rx="16" fill="url(#bCard)" stroke="#1E293B" stroke-width="1.5" />
-    <path d="M 1 17 Q 1 1 17 1 L 567 1 Q 583 1 583 17 L 583 38 L 1 38 Z" fill="#161B22" />
-    <line x1="1" y1="38" x2="583" y2="38" stroke="#1E293B" stroke-width="1" />
-    <circle cx="20" cy="19.5" r="4.5" fill="#EF4444" fill-opacity="0.85" />
-    <circle cx="36" cy="19.5" r="4.5" fill="#F59E0B" fill-opacity="0.85" />
-    <circle cx="52" cy="19.5" r="4.5" fill="#10B981" fill-opacity="0.85" />
-    <text x="292" y="23.5" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">profile.config.ts</text>
+    <rect x="1" y="1" width="576" height="363" rx="16" fill="url(#cardDark)" stroke="#26204A" stroke-width="1.5" />
+    <!-- Top Chrome -->
+    <path d="M 1 17 Q 1 1 17 1 L 561 1 Q 577 1 577 17 L 577 40 L 1 40 Z" fill="#0B0E20" />
+    <line x1="1" y1="40" x2="577" y2="40" stroke="#1E293B" stroke-width="1" />
+    <circle cx="20" cy="20.5" r="4.5" fill="#FB7185" />
+    <circle cx="36" cy="20.5" r="4.5" fill="#FBBF24" />
+    <circle cx="52" cy="20.5" r="4.5" fill="#10F5A0" />
 
-    <text x="20" y="68" class="mono code"><tspan class="ln">01  </tspan><tspan class="kw">export const</tspan> <tspan class="tx">sebastian:</tspan> <tspan class="ty">SoftwareEngineer</tspan> <tspan class="tx">= {</tspan></text>
-    <text x="20" y="92" class="mono code"><tspan class="ln">02  </tspan>  <tspan class="key">name</tspan><tspan class="tx">: </tspan><tspan class="str">"Sebastián Ortiz"</tspan><tspan class="tx">,</tspan></text>
-    <text x="20" y="116" class="mono code"><tspan class="ln">03  </tspan>  <tspan class="key">degree</tspan><tspan class="tx">: </tspan><tspan class="str">"Ingeniería en Software — UTA (FISEI)"</tspan><tspan class="tx">,</tspan></text>
-    <text x="20" y="140" class="mono code"><tspan class="ln">04  </tspan>  <tspan class="key">location</tspan><tspan class="tx">: </tspan><tspan class="str">"Ambato, Ecuador (UTC-5)"</tspan><tspan class="tx">,</tspan></text>
-    <text x="20" y="164" class="mono code"><tspan class="ln">05  </tspan>  <tspan class="key">focus</tspan><tspan class="tx">: [</tspan></text>
-    <text x="20" y="188" class="mono code"><tspan class="ln">06  </tspan>    <tspan class="str">"Frontend Architecture &amp; Motion UI"</tspan><tspan class="tx">,</tspan></text>
-    <text x="20" y="212" class="mono code"><tspan class="ln">07  </tspan>    <tspan class="str">"Scalable REST APIs &amp; Microservices"</tspan><tspan class="tx">,</tspan></text>
-    <text x="20" y="236" class="mono code"><tspan class="ln">08  </tspan>    <tspan class="str">"Computer Vision, ML &amp; Embedded IoT"</tspan></text>
-    <text x="20" y="260" class="mono code"><tspan class="ln">09  </tspan>  <tspan class="tx">],</tspan></text>
-    <text x="20" y="284" class="mono code"><tspan class="ln">10  </tspan>  <tspan class="key">openToWork</tspan><tspan class="tx">: </tspan><tspan class="bool">true</tspan></text>
-    <text x="20" y="308" class="mono code"><tspan class="ln">11  </tspan><tspan class="tx">};</tspan></text>
-    <rect class="blink" x="68" y="296" width="8" height="14" rx="1.5" fill="#38BDF8" />
+    <!-- Active File Tab -->
+    <rect x="76" y="8" width="166" height="32" rx="8" fill="#121631" stroke="#2E2656" stroke-width="1" />
+    <rect x="76" y="8" width="166" height="2.5" rx="1" fill="url(#neonAccent)" />
+    <text x="159" y="28" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#F8FAFC">engineer.profile.ts</text>
+
+    <!-- Git Branch Pill -->
+    <rect x="498" y="11" width="64" height="19" rx="9.5" fill="#1E1B4B" stroke="#A855F7" stroke-opacity="0.55" />
+    <text x="530" y="23.8" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#C084FC">main</text>
+
+    <!-- Animated Highlight Line -->
+    <rect class="active-line" x="4" y="106" width="568" height="24" fill="#00F0FF" fill-opacity="0.06" />
+
+    <!-- TypeScript Code -->
+    <text x="20" y="74" class="mono code"><tspan class="ln">01  </tspan><tspan class="kw">export const</tspan> <tspan class="tx">sebastian:</tspan> <tspan class="ty">FrontendFullStack</tspan> <tspan class="tx">= {</tspan></text>
+    <text x="20" y="98" class="mono code"><tspan class="ln">02  </tspan>  <tspan class="key">name</tspan><tspan class="tx">: </tspan><tspan class="str">"Sebastián Ortiz"</tspan><tspan class="tx">,</tspan></text>
+    <text x="20" y="122" class="mono code"><tspan class="ln">03  </tspan>  <tspan class="key">education</tspan><tspan class="tx">: </tspan><tspan class="str">"Ing. en Software — UTA (FISEI)"</tspan><tspan class="tx">,</tspan></text>
+    <text x="20" y="146" class="mono code"><tspan class="ln">04  </tspan>  <tspan class="key">location</tspan><tspan class="tx">: </tspan><tspan class="str">"Ambato, Ecuador · Remote Ready"</tspan><tspan class="tx">,</tspan></text>
+    <text x="20" y="170" class="mono code"><tspan class="ln">05  </tspan>  <tspan class="key">craft</tspan><tspan class="tx">: [</tspan></text>
+    <text x="20" y="194" class="mono code"><tspan class="ln">06  </tspan>    <tspan class="str">"Motion UI, SVG &amp; Design Systems"</tspan><tspan class="tx">,</tspan></text>
+    <text x="20" y="218" class="mono code"><tspan class="ln">07  </tspan>    <tspan class="str">"React, TypeScript &amp; Clean Frontend"</tspan><tspan class="tx">,</tspan></text>
+    <text x="20" y="242" class="mono code"><tspan class="ln">08  </tspan>    <tspan class="str">"FastAPI, Node.js, Docker &amp; AI/CV"</tspan></text>
+    <text x="20" y="266" class="mono code"><tspan class="ln">09  </tspan>  <tspan class="tx">],</tspan></text>
+    <text x="20" y="290" class="mono code"><tspan class="ln">10  </tspan>  <tspan class="key">availableForHire</tspan><tspan class="tx">: </tspan><tspan class="bool">true</tspan></text>
+    <text x="20" y="314" class="mono code"><tspan class="ln">11  </tspan><tspan class="tx">};</tspan></text>
+    <rect class="blink" x="68" y="302" width="8" height="14" rx="1.5" fill="#00F0FF" filter="url(#glowB)" />
+
+    <!-- Bottom IDE Status Bar -->
+    <path d="M 1 334 L 577 334 L 577 348 Q 577 364 561 364 L 17 364 Q 1 364 1 348 Z" fill="#0B0E20" />
+    <line x1="1" y1="334" x2="577" y2="334" stroke="#1E293B" stroke-width="1" />
+    <circle cx="18" cy="349" r="3.5" fill="#10F5A0" filter="url(#glowB)" />
+    <text x="28" y="352.5" class="mono" font-size="9.5" fill="#94A3B8">TypeScript 5.8 · Strict Mode</text>
+    <text x="560" y="352.5" text-anchor="end" class="mono" font-size="9.5" fill="#00F0FF">0 Errors · Ready</text>
   </g>
 
-  <!-- TOP-RIGHT BENTO CARD: Core Capabilities -->
+  <!-- TOP-RIGHT CARD: Live Animated Neon Pentagon Radar Chart -->
   <g>
-    <rect x="600" y="1" width="399" height="196" rx="16" fill="url(#bCard)" stroke="#1E293B" stroke-width="1.5" />
-    <text x="620" y="29" class="mono eyebrow">CORE CAPABILITIES</text>
+    <rect x="594" y="1" width="405" height="222" rx="16" fill="url(#cardDark)" stroke="#26204A" stroke-width="1.5" />
+    <rect x="595" y="1" width="403" height="2.5" rx="1" fill="url(#neonAccent)" />
+    <text x="614" y="28" class="mono kicker">SKILL RADAR · LIVE TELEMETRY</text>
+    <circle class="led" cx="978" cy="24" r="3.5" fill="#10F5A0" filter="url(#glowB)" />
 
-    <!-- Bar 1 -->
-    <text x="620" y="54" class="sans lbl">Frontend UI / React &amp; TypeScript</text>
-    <text x="978" y="54" text-anchor="end" class="mono pct">HIGH FOCUS</text>
-    <rect x="620" y="61" width="358" height="7" rx="3.5" fill="#1E293B" />
-    <rect class="m1" x="620" y="61" width="332" height="7" rx="3.5" fill="url(#meterCyan)" />
+    <!-- Concentric Pentagon Grids centered at (798, 124) -->
+    <!-- Outer R=68 -->
+    <polygon points="798,56 862.7,103 838,179 758,179 733.3,103" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1" />
+    <!-- Mid R=46 -->
+    <polygon points="798,78 841.7,109.8 825,161.2 771,161.2 754.3,109.8" fill="none" stroke="#334155" stroke-opacity="0.45" stroke-width="1" />
+    <!-- Inner R=24 -->
+    <polygon points="798,100 820.8,116.6 812.1,143.4 783.9,143.4 775.2,116.6" fill="none" stroke="#334155" stroke-opacity="0.35" stroke-width="1" />
 
-    <!-- Bar 2 -->
-    <text x="620" y="90" class="sans lbl">Backend APIs / FastAPI &amp; Node.js</text>
-    <text x="978" y="90" text-anchor="end" class="mono pct">PRODUCTION</text>
-    <rect x="620" y="97" width="358" height="7" rx="3.5" fill="#1E293B" />
-    <rect class="m2" x="620" y="97" width="318" height="7" rx="3.5" fill="url(#meterIndigo)" />
+    <!-- Axes -->
+    <g stroke="#334155" stroke-opacity="0.45" stroke-width="1">
+      <line x1="798" y1="124" x2="798" y2="56" />
+      <line x1="798" y1="124" x2="862.7" y2="103" />
+      <line x1="798" y1="124" x2="838" y2="179" />
+      <line x1="798" y1="124" x2="758" y2="179" />
+      <line x1="798" y1="124" x2="733.3" y2="103" />
+    </g>
 
-    <!-- Bar 3 -->
-    <text x="620" y="126" class="sans lbl">AI, Computer Vision &amp; IoT Systems</text>
-    <text x="978" y="126" text-anchor="end" class="mono pct">APPLIED ML</text>
-    <rect x="620" y="133" width="358" height="7" rx="3.5" fill="#1E293B" />
-    <rect class="m3" x="620" y="133" width="302" height="7" rx="3.5" fill="url(#meterViolet)" />
+    <!-- Rotating Glowing Radar Sweep Wedge -->
+    <path class="radar-sweep" d="M 798 124 L 798 56 A 68 68 0 0 1 856 90 Z" fill="url(#sweepGrad)" />
 
-    <!-- Bar 4 -->
-    <text x="620" y="162" class="sans lbl">Docker, SQL/NoSQL &amp; Cloud CI/CD</text>
-    <text x="978" y="162" text-anchor="end" class="mono pct">WORKFLOW</text>
-    <rect x="620" y="169" width="358" height="7" rx="3.5" fill="#1E293B" />
-    <rect class="m4" x="620" y="169" width="290" height="7" rx="3.5" fill="url(#meterEmerald)" />
+    <!-- Breathing Neon Skill Polygon -->
+    <g class="radar-shape">
+      <polygon points="798,61 857,105 831,170 764,171 744,106" fill="url(#radarPoly)" stroke="url(#neonAccent)" stroke-width="2.2" filter="url(#glowB)" />
+      <circle cx="798" cy="61" r="3.8" fill="#00F0FF" filter="url(#glowB)" />
+      <circle cx="857" cy="105" r="3.8" fill="#A855F7" filter="url(#glowB)" />
+      <circle cx="831" cy="170" r="3.8" fill="#EC4899" filter="url(#glowB)" />
+      <circle cx="764" cy="171" r="3.8" fill="#10F5A0" filter="url(#glowB)" />
+      <circle cx="744" cy="106" r="3.8" fill="#38BDF8" filter="url(#glowB)" />
+    </g>
+
+    <!-- Radar Vertex Labels -->
+    <text x="798" y="47" text-anchor="middle" class="mono rlbl">FRONTEND / UI</text>
+    <text x="872" y="106" text-anchor="start" class="mono rlbl">BACKEND APIS</text>
+    <text x="844" y="196" text-anchor="start" class="mono rlbl">AI &amp; VISION</text>
+    <text x="752" y="196" text-anchor="end" class="mono rlbl">DOCKER / CLOUD</text>
+    <text x="724" y="106" text-anchor="end" class="mono rlbl">REACT / TS</text>
   </g>
 
-  <!-- BOTTOM-RIGHT BENTO CARD: Animated Data-Flow Pipeline -->
+  <!-- BOTTOM-RIGHT CARD: Realtime Bidirectional Data-Flow Architecture -->
   <g>
-    <rect x="600" y="213" width="399" height="116" rx="16" fill="url(#bCard)" stroke="#1E293B" stroke-width="1.5" />
-    <text x="620" y="239" class="mono eyebrow">END-TO-END DELIVERY FLOW</text>
+    <rect x="594" y="239" width="405" height="125" rx="16" fill="url(#cardDark)" stroke="#26204A" stroke-width="1.5" />
+    <text x="614" y="264" class="mono kicker">BIDIRECTIONAL SYSTEM FLOW</text>
 
-    <!-- Connecting Animated Dashed Lines -->
-    <line class="flow-dash" x1="712" y1="282" x2="754" y2="282" stroke="#38BDF8" stroke-width="2" />
-    <line class="flow-dash" x1="846" y1="282" x2="888" y2="282" stroke="#818CF8" stroke-width="2" />
+    <!-- Curved Forward & Return Signal Paths -->
+    <path class="wire-f" d="M 712 296 Q 733 282 754 296" fill="none" stroke="#00F0FF" stroke-width="1.8" />
+    <path class="wire-r" d="M 754 316 Q 733 330 712 316" fill="none" stroke="#EC4899" stroke-width="1.4" stroke-opacity="0.7" />
 
-    <!-- Moving Data Packets -->
-    <circle r="3.5" fill="#38BDF8">
-      <animateMotion dur="1.6s" repeatCount="indefinite" path="M 712 282 L 754 282" />
+    <path class="wire-f" d="M 846 296 Q 867 282 888 296" fill="none" stroke="#A855F7" stroke-width="1.8" />
+    <path class="wire-r" d="M 888 316 Q 867 330 846 316" fill="none" stroke="#10F5A0" stroke-width="1.4" stroke-opacity="0.7" />
+
+    <!-- Animated Glowing Signal Orbs -->
+    <circle r="3.5" fill="#00F0FF" filter="url(#glowB)">
+      <animateMotion dur="1.5s" repeatCount="indefinite" path="M 712 296 Q 733 282 754 296" />
     </circle>
-    <circle r="3.5" fill="#C084FC">
-      <animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite" path="M 846 282 L 888 282" />
+    <circle r="3" fill="#EC4899" filter="url(#glowB)">
+      <animateMotion dur="1.8s" begin="0.4s" repeatCount="indefinite" path="M 754 316 Q 733 330 712 316" />
+    </circle>
+    <circle r="3.5" fill="#A855F7" filter="url(#glowB)">
+      <animateMotion dur="1.5s" begin="0.3s" repeatCount="indefinite" path="M 846 296 Q 867 282 888 296" />
+    </circle>
+    <circle r="3" fill="#10F5A0" filter="url(#glowB)">
+      <animateMotion dur="1.8s" begin="0.7s" repeatCount="indefinite" path="M 888 316 Q 867 330 846 316" />
     </circle>
 
-    <!-- Node 1: UI -->
-    <rect x="620" y="256" width="92" height="52" rx="10" fill="#111827" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2" class="glow-node" />
-    <text x="666" y="279" text-anchor="middle" class="mono node-txt">CLIENT UI</text>
-    <text x="666" y="294" text-anchor="middle" class="mono node-sub">React · TS</text>
+    <!-- Nodes -->
+    <rect x="614" y="280" width="98" height="54" rx="11" fill="#0E1228" stroke="#00F0FF" stroke-opacity="0.65" stroke-width="1.2" />
+    <text x="663" y="303" text-anchor="middle" class="mono ntxt">CLIENT UI</text>
+    <text x="663" y="319" text-anchor="middle" class="mono nsub">React · Motion</text>
 
-    <!-- Node 2: API -->
-    <rect x="754" y="256" width="92" height="52" rx="10" fill="#111827" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1.2" class="glow-node" />
-    <text x="800" y="279" text-anchor="middle" class="mono node-txt">CORE API</text>
-    <text x="800" y="294" text-anchor="middle" class="mono node-sub">FastAPI · Node</text>
+    <rect x="754" y="280" width="92" height="54" rx="11" fill="#0E1228" stroke="#A855F7" stroke-opacity="0.65" stroke-width="1.2" />
+    <text x="800" y="303" text-anchor="middle" class="mono ntxt">API CORE</text>
+    <text x="800" y="319" text-anchor="middle" class="mono nsub">FastAPI · Node</text>
 
-    <!-- Node 3: AI/DB -->
-    <rect x="888" y="256" width="92" height="52" rx="10" fill="#111827" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.2" class="glow-node" />
-    <text x="934" y="279" text-anchor="middle" class="mono node-txt">DATA &amp; AI</text>
-    <text x="934" y="294" text-anchor="middle" class="mono node-sub">SQL · CV · IoT</text>
+    <rect x="888" y="280" width="94" height="54" rx="11" fill="#0E1228" stroke="#10F5A0" stroke-opacity="0.65" stroke-width="1.2" />
+    <text x="935" y="303" text-anchor="middle" class="mono ntxt">AI &amp; DATA</text>
+    <text x="935" y="319" text-anchor="middle" class="mono nsub">CV · SQL · IoT</text>
   </g>
 </svg>

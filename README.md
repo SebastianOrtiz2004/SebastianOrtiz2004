@@ -6,21 +6,21 @@
 
 <div align="center">
   <a href="https://github.com/SebastianOrtiz2004">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&multiline=false&width=780&height=42&lines=Frontend+Architecture+%C2%B7+Motion+UI+%C2%B7+Design+Systems;Full-Stack+Engineering+%C2%B7+React+%2F+TypeScript+%2F+FastAPI+%2F+Node.js;Artificial+Intelligence+%C2%B7+Computer+Vision+%C2%B7+IoT+Systems;Software+Engineering+%40+Universidad+T%C3%A9cnica+de+Ambato" alt="Role Typing Animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1100&color=00F0FF&center=true&vCenter=true&multiline=false&width=800&height=42&lines=Frontend+Engineering+%C2%B7+Motion+UI+%C2%B7+Design+Systems;Full-Stack+Architecture+%C2%B7+React+%2F+TypeScript+%2F+FastAPI+%2F+Node.js;Computer+Vision+%C2%B7+Machine+Learning+%C2%B7+ESP32+IoT;Software+Engineering+%40+Universidad+T%C3%A9cnica+de+Ambato" alt="Role Typing Animation" />
   </a>
 </div>
 
 <div align="center">
   <a href="mailto:sortiz7841@uta.edu.ec">
-    <img src="https://img.shields.io/badge/EMAIL-sortiz7841%40uta.edu.ec-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=0F172A" alt="Email" />
+    <img src="https://img.shields.io/badge/EMAIL-sortiz7841%40uta.edu.ec-0B0E20?style=for-the-badge&logo=gmail&logoColor=00F0FF&labelColor=141030" alt="Email" />
   </a>
   <a href="https://wa.me/593998067093">
-    <img src="https://img.shields.io/badge/WHATSAPP-DIRECT_CHAT-0B1120?style=for-the-badge&logo=whatsapp&logoColor=34D399&labelColor=0F172A" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WHATSAPP-DIRECT_CHAT-0B0E20?style=for-the-badge&logo=whatsapp&logoColor=10F5A0&labelColor=141030" alt="WhatsApp" />
   </a>
   <a href="https://sebastianortiz2004.github.io">
-    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-0B1120?style=for-the-badge&logo=vercel&logoColor=818CF8&labelColor=0F172A" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_SITE-0B0E20?style=for-the-badge&logo=vercel&logoColor=A855F7&labelColor=141030" alt="Portfolio" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=SebastianOrtiz2004&label=PROFILE+VIEWS&color=0284C7&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=SebastianOrtiz2004&label=VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br />
@@ -32,19 +32,19 @@
 <br />
 
 <div align="center">
-  <img src="./assets/bento-about.svg" alt="Bento Profile — TypeScript Config, Core Capabilities, and Delivery Architecture" width="100%" />
+  <img src="./assets/bento-about.svg" alt="Bento Profile — TypeScript Editor, Animated Neon Skill Radar, and Bidirectional Flow" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/sec-stack.svg" alt="02 Arquitectura y Stack Tecnológico" width="100%" />
+  <img src="./assets/sec-stack.svg" alt="02 Arquitectura y Stack" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/stack-architecture.svg" alt="3-Layer Stack Architecture" width="100%" />
+  <img src="./assets/stack-architecture.svg" alt="Luminous 3-Layer Circuit Stack Architecture" width="100%" />
 </div>
 
 <br />
@@ -109,26 +109,26 @@
 <br />
 
 <div align="center">
-  <img src="./assets/sec-metrics.svg" alt="05 Telemetría y Actividad en GitHub" width="100%" />
+  <img src="./assets/sec-metrics.svg" alt="05 Telemetría y Actividad GitHub" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SebastianOrtiz2004&theme=tokyo_night" width="96%" alt="Resumen de Actividad en GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SebastianOrtiz2004&theme=aura" width="96%" alt="Resumen de Actividad en GitHub" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=SebastianOrtiz2004&show_icons=true&theme=tokyonight&bg_color=090D16&border_color=1E293B&border_radius=12&title_color=38BDF8&icon_color=818CF8&text_color=CBD5E1&locale=es" height="175" alt="Estadísticas de GitHub" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SebastianOrtiz2004&layout=compact&theme=tokyonight&bg_color=090D16&border_color=1E293B&border_radius=12&title_color=38BDF8&text_color=CBD5E1&langs_count=6&locale=es" height="175" alt="Lenguajes más usados" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=SebastianOrtiz2004&show_icons=true&bg_color=45,070917,0D1025,181234&border_color=2E2656&border_radius=14&title_color=00F0FF&icon_color=A855F7&text_color=E2E8F0&ring_color=EC4899&locale=es" height="175" alt="Estadísticas de GitHub" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=SebastianOrtiz2004&layout=compact&bg_color=45,070917,0D1025,181234&border_color=2E2656&border_radius=14&title_color=00F0FF&text_color=E2E8F0&langs_count=6&locale=es" height="175" alt="Lenguajes más usados" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=SebastianOrtiz2004&theme=tokyonight&background=090D16&border=1E293B&border_radius=12&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8&locale=es" alt="Racha de Contribuciones" />
+  <img src="https://streak-stats.demolab.com?user=SebastianOrtiz2004&background=45,070917,0D1025,181234&border=2E2656&border_radius=14&ring=00F0FF&fire=EC4899&currStreakLabel=00F0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=CBD5E1&dates=94A3B8&stroke=2E2656&locale=es" alt="Racha de Contribuciones" />
 </div>
 
 <!--
@@ -157,16 +157,16 @@
 <div align="center">
   <p>Disponible para <strong>prácticas preprofesionales, posiciones Junior Frontend / Full-Stack y proyectos de alto impacto</strong>.</p>
   <a href="mailto:sortiz7841@uta.edu.ec">
-    <img src="https://img.shields.io/badge/ENVIAR_CORREO-sortiz7841%40uta.edu.ec-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8&labelColor=0F172A" alt="Correo Electrónico" />
+    <img src="https://img.shields.io/badge/ENVIAR_CORREO-sortiz7841%40uta.edu.ec-0B0E20?style=for-the-badge&logo=gmail&logoColor=00F0FF&labelColor=141030" alt="Correo Electrónico" />
   </a>
   <a href="https://wa.me/593998067093">
-    <img src="https://img.shields.io/badge/WHATSAPP-%2B593_99_806_7093-0B1120?style=for-the-badge&logo=whatsapp&logoColor=34D399&labelColor=0F172A" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WHATSAPP-%2B593_99_806_7093-0B0E20?style=for-the-badge&logo=whatsapp&logoColor=10F5A0&labelColor=141030" alt="WhatsApp" />
   </a>
   <a href="https://github.com/SebastianOrtiz2004?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIOS-GITHUB-0B1120?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0F172A" alt="Repositorios GitHub" />
+    <img src="https://img.shields.io/badge/REPOSITORIOS-GITHUB-0B0E20?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=141030" alt="Repositorios GitHub" />
   </a>
   <a href="https://sebastianortiz2004.github.io">
-    <img src="https://img.shields.io/badge/SITIO_WEB-PORTAFOLIO-0B1120?style=for-the-badge&logo=googlechrome&logoColor=818CF8&labelColor=0F172A" alt="Portafolio Web" />
+    <img src="https://img.shields.io/badge/SITIO_WEB-PORTAFOLIO-0B0E20?style=for-the-badge&logo=googlechrome&logoColor=EC4899&labelColor=141030" alt="Portafolio Web" />
   </a>
 </div>
 
