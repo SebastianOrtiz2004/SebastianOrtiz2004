@@ -1,57 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 135" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 180" width="100%" height="100%">
   <defs>
-    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16" />
-      <stop offset="50%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#1E1B4B" />
+    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#17153B" />
     </linearGradient>
-    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="ftWave1" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#A855F7" stop-opacity="0.22" />
     </linearGradient>
-    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.16" />
-      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.18" />
+    <linearGradient id="ftWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.14" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.16" />
     </linearGradient>
-    <clipPath id="fClip">
-      <rect x="0" y="0" width="1000" height="135" rx="14" ry="14" />
+    <linearGradient id="ftLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="ftClip">
+      <rect width="1000" height="180" rx="16" ry="16" />
     </clipPath>
     <style>
-      .cta {
-        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
-        font-size: 20px;
-        font-weight: 700;
-        fill: #F8FAFC;
-      }
-      .sub {
-        font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
-        font-size: 12.5px;
-        fill: #94A3B8;
-        letter-spacing: 1px;
-      }
-      .fw1 { animation: shift1 10s ease-in-out infinite alternate; }
-      .fw2 { animation: shift2 13s ease-in-out infinite alternate; }
-      @keyframes shift1 {
-        0% { transform: translateX(0px); }
-        100% { transform: translateX(-50px); }
-      }
-      @keyframes shift2 {
-        0% { transform: translateX(-45px); }
-        100% { transform: translateX(25px); }
-      }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .cta { font-size: 22px; font-weight: 800; fill: #F8FAFC; letter-spacing: -0.4px; }
+      .sub { font-size: 12px; font-weight: 600; fill: #94A3B8; letter-spacing: 1.6px; }
+      .w1 { animation: waveL 9s ease-in-out infinite alternate; }
+      .w2 { animation: waveR 12s ease-in-out infinite alternate; }
+      .tw1 { animation: twinkle 3.2s ease-in-out infinite; }
+      .tw2 { animation: twinkle 4.4s ease-in-out infinite 1s; }
+      @keyframes waveL { 0% { transform: translateX(0); } 100% { transform: translateX(-65px); } }
+      @keyframes waveR { 0% { transform: translateX(-55px); } 100% { transform: translateX(30px); } }
+      @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
     </style>
   </defs>
 
-  <g clip-path="url(#fClip)">
-    <rect width="1000" height="135" fill="url(#fBg)" />
-    <path class="fw1" d="M -60 40 Q 200 5 460 38 T 940 28 T 1180 42 L 1180 0 L -60 0 Z" fill="url(#fWave1)" />
-    <path class="fw2" d="M -80 28 Q 220 55 500 22 T 960 36 T 1180 24 L 1180 0 L -80 0 Z" fill="url(#fWave2)" />
+  <g clip-path="url(#ftClip)">
+    <rect width="1000" height="180" fill="url(#ftBg)" />
 
-    <text x="500" y="76" text-anchor="middle" class="cta">¿Buscas un desarrollador con ganas de construir impacto real?</text>
-    <text x="500" y="104" text-anchor="middle" class="sub">¡CONECTEMOS Y CREEMOS SOFTWARE EXTRAORDINARIO!  •  SEBASTIÁN ORTIZ</text>
+    <!-- Top Kinetic Waves -->
+    <path class="w1" d="M -80 46 Q 190 8 460 44 T 960 32 T 1220 46 L 1220 0 L -80 0 Z" fill="url(#ftWave1)" />
+    <path class="w2" d="M -90 34 Q 230 66 520 26 T 980 44 T 1220 28 L 1220 0 L -90 0 Z" fill="url(#ftWave2)" />
 
-    <rect x="0.75" y="0.75" width="998.5" height="133.5" rx="13.5" ry="13.5" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5" />
+    <!-- Ambient Stars -->
+    <circle class="tw1" cx="120" cy="82" r="2" fill="#38BDF8" />
+    <circle class="tw2" cx="235" cy="144" r="1.8" fill="#818CF8" />
+    <circle class="tw1" cx="810" cy="76" r="2" fill="#C084FC" />
+    <circle class="tw2" cx="905" cy="138" r="1.8" fill="#38BDF8" />
+
+    <!-- Editorial CTA -->
+    <text x="500" y="96" text-anchor="middle" class="sans cta">Construyamos productos digitales memorables</text>
+    <rect x="330" y="112" width="340" height="1.5" fill="url(#ftLine)" />
+    <text x="500" y="138" text-anchor="middle" class="mono sub">SEBASTIÁN ORTIZ  ·  FRONTEND &amp; FULL-STACK ENGINEERING  ·  ECUADOR</text>
+
+    <!-- Gliding bottom light beam -->
+    <rect x="-180" y="177" width="180" height="3" fill="#38BDF8" fill-opacity="0.85">
+      <animate attributeName="x" from="-180" to="1000" dur="4.2s" repeatCount="indefinite" />
+    </rect>
+
+    <rect x="0.75" y="0.75" width="998.5" height="178.5" rx="15.5" ry="15.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
   </g>
 </svg>

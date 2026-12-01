@@ -1,180 +1,291 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="100%" height="100%">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16" />
-      <stop offset="50%" stop-color="#0F172A" />
-      <stop offset="100%" stop-color="#1E1B4B" />
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="50%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#111827" />
     </linearGradient>
 
-    <radialGradient id="glowCyan" cx="20%" cy="30%" r="55%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    <radialGradient id="auroraCyan" cx="22%" cy="28%" r="55%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#0284C7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="glowViolet" cx="85%" cy="45%" r="50%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.24" />
-      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    <radialGradient id="auroraViolet" cx="82%" cy="35%" r="52%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.26" />
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
     </radialGradient>
 
-    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <radialGradient id="auroraTeal" cx="55%" cy="95%" r="48%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="nameShimmer" x1="0%" y1="0%" x2="200%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" />
-      <stop offset="55%" stop-color="#E0F2FE" />
+      <stop offset="35%" stop-color="#E0F2FE" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="65%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+      <animate attributeName="x1" values="-100%;100%" dur="5.5s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;300%" dur="5.5s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="borderSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.6" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0.6" />
+      <animate attributeName="x1" values="-100%;100%" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="0%;200%" dur="6s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="glassCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.88" />
+    </linearGradient>
+
+    <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" />
       <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
 
-    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" />
-      <stop offset="50%" stop-color="#818CF8" />
-      <stop offset="100%" stop-color="#C084FC" stop-opacity="0" />
+    <linearGradient id="sparkArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </linearGradient>
 
-    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
-      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.22" />
-    </linearGradient>
-
-    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.14" />
-      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.16" />
-    </linearGradient>
-
-    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.16" />
+    <pattern id="archGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1" />
     </pattern>
 
-    <clipPath id="cardClip">
-      <rect x="0" y="0" width="1000" height="260" rx="16" ry="16" />
+    <clipPath id="heroClip">
+      <rect x="0" y="0" width="1000" height="330" rx="18" ry="18" />
     </clipPath>
 
     <style>
-      .title {
-        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
-        font-size: 52px;
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+
+      .hero-name {
+        font-size: 54px;
         font-weight: 800;
-        letter-spacing: -1px;
-        fill: url(#textGrad);
-        animation: fadeSlide 0.9s ease-out forwards;
+        letter-spacing: -1.6px;
+        fill: url(#nameShimmer);
       }
-      .subtitle {
-        font-family: 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace;
-        font-size: 14.5px;
+      .hero-sub {
+        font-size: 13.5px;
         font-weight: 600;
-        letter-spacing: 2.2px;
+        letter-spacing: 2px;
         fill: #94A3B8;
-        animation: fadeSlide 1.2s ease-out forwards;
       }
-      .badge-text {
-        font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
-        font-size: 11.5px;
-        font-weight: 600;
-        letter-spacing: 1.2px;
+      .hero-desc {
+        font-size: 14px;
+        font-weight: 400;
+        fill: #CBD5E1;
+      }
+      .pill-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.4px;
         fill: #A7F3D0;
       }
-      .code-symbol {
-        font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
-        font-size: 32px;
+      .stat-val {
+        font-size: 15px;
         font-weight: 700;
-        fill: #38BDF8;
+        fill: #F8FAFC;
       }
-      .pulse-dot {
-        animation: pulseDot 2s ease-in-out infinite;
-        transform-origin: 64px 56px;
+      .stat-lbl {
+        font-size: 9.5px;
+        font-weight: 600;
+        letter-spacing: 1.2px;
+        fill: #64748B;
       }
-      .ring-outer {
-        transform-origin: 830px 128px;
-        animation: spinCW 22s linear infinite;
-      }
-      .ring-inner {
-        transform-origin: 830px 128px;
-        animation: spinCCW 14s linear infinite;
-      }
-      .float-slow {
-        animation: floatY 5s ease-in-out infinite;
-      }
-      .float-fast {
-        animation: floatY 3.8s ease-in-out infinite;
-      }
-      .wave-1 {
-        animation: waveMove 9s ease-in-out infinite alternate;
-      }
-      .wave-2 {
-        animation: waveMoveRev 12s ease-in-out infinite alternate;
-      }
+      .code-line { font-size: 10.5px; }
+      .kw { fill: #C084FC; }
+      .fn { fill: #38BDF8; }
+      .str { fill: #34D399; }
+      .tag { fill: #7DD3FC; }
+      .mut { fill: #64748B; }
+      .txt { fill: #E2E8F0; }
 
-      @keyframes fadeSlide {
-        0% { opacity: 0; transform: translateY(8px); }
-        100% { opacity: 1; transform: translateY(0); }
+      .aurora-drift-1 { animation: driftA 11s ease-in-out infinite alternate; }
+      .aurora-drift-2 { animation: driftB 14s ease-in-out infinite alternate; }
+      .float-ide { animation: floatSlow 6s ease-in-out infinite; }
+      .float-preview { animation: floatMed 4.8s ease-in-out infinite; }
+      .pulse-ring {
+        transform-origin: 62px 54px;
+        animation: radar 2.4s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
       }
-      @keyframes pulseDot {
-        0%, 100% { opacity: 1; transform: scale(1); }
-        50% { opacity: 0.45; transform: scale(1.35); }
+      .spark-path {
+        stroke-dasharray: 220;
+        stroke-dashoffset: 220;
+        animation: drawSpark 4s ease-in-out infinite;
       }
-      @keyframes spinCW {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
+      .bar1 { transform-origin: 623px 236px; animation: barBounce1 3.2s ease-in-out infinite; }
+      .bar2 { transform-origin: 641px 236px; animation: barBounce2 2.8s ease-in-out infinite; }
+      .bar3 { transform-origin: 659px 236px; animation: barBounce3 3.5s ease-in-out infinite; }
+      .bar4 { transform-origin: 677px 236px; animation: barBounce4 3.0s ease-in-out infinite; }
+      .bar5 { transform-origin: 695px 236px; animation: barBounce2 3.6s ease-in-out infinite; }
+      .cursor-blink { animation: blink 1s steps(2, start) infinite; }
+      .toggle-knob { animation: toggleSlide 4.5s ease-in-out infinite; }
+      .toggle-bg { animation: toggleColor 4.5s ease-in-out infinite; }
+      .scan-line { animation: scanY 4.5s linear infinite; }
+
+      @keyframes driftA {
+        0% { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(35px, -18px) scale(1.08); }
       }
-      @keyframes spinCCW {
-        from { transform: rotate(360deg); }
-        to { transform: rotate(0deg); }
+      @keyframes driftB {
+        0% { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(-30px, 20px) scale(1.06); }
       }
-      @keyframes floatY {
+      @keyframes floatSlow {
         0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-7px); }
+        50% { transform: translateY(-6px); }
       }
-      @keyframes waveMove {
-        0% { transform: translateX(0px); }
-        100% { transform: translateX(-60px); }
+      @keyframes floatMed {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-9px); }
       }
-      @keyframes waveMoveRev {
-        0% { transform: translateX(-40px); }
-        100% { transform: translateX(30px); }
+      @keyframes radar {
+        0% { transform: scale(1); opacity: 0.85; }
+        100% { transform: scale(2.8); opacity: 0; }
+      }
+      @keyframes drawSpark {
+        0% { stroke-dashoffset: 220; opacity: 0.4; }
+        45% { stroke-dashoffset: 0; opacity: 1; }
+        80% { stroke-dashoffset: 0; opacity: 1; }
+        100% { stroke-dashoffset: -220; opacity: 0.4; }
+      }
+      @keyframes barBounce1 { 0%, 100% { transform: scaleY(0.55); } 50% { transform: scaleY(1); } }
+      @keyframes barBounce2 { 0%, 100% { transform: scaleY(0.85); } 50% { transform: scaleY(0.45); } }
+      @keyframes barBounce3 { 0%, 100% { transform: scaleY(0.42); } 50% { transform: scaleY(0.95); } }
+      @keyframes barBounce4 { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.6); } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes toggleSlide {
+        0%, 35% { transform: translateX(0px); }
+        50%, 85% { transform: translateX(16px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes toggleColor {
+        0%, 35% { fill: #334155; }
+        50%, 85% { fill: #0EA5E9; }
+        100% { fill: #334155; }
+      }
+      @keyframes scanY {
+        0% { transform: translateY(0px); opacity: 0; }
+        15% { opacity: 0.55; }
+        85% { opacity: 0.55; }
+        100% { transform: translateY(155px); opacity: 0; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <!-- Base Background -->
-    <rect width="1000" height="260" fill="url(#bgGrad)" />
-    <rect width="1000" height="260" fill="url(#dotGrid)" />
-    <rect width="1000" height="260" fill="url(#glowCyan)" />
-    <rect width="1000" height="260" fill="url(#glowViolet)" />
+  <g clip-path="url(#heroClip)">
+    <!-- Canvas -->
+    <rect width="1000" height="330" fill="url(#bgMain)" />
+    <rect width="1000" height="330" fill="url(#archGrid)" />
+    <rect class="aurora-drift-1" x="-40" y="-40" width="1080" height="410" fill="url(#auroraCyan)" />
+    <rect class="aurora-drift-2" x="-40" y="-40" width="1080" height="410" fill="url(#auroraViolet)" />
+    <rect width="1000" height="330" fill="url(#auroraTeal)" />
 
-    <!-- Animated Bottom Waves -->
-    <path class="wave-1" d="M -50 222 Q 160 185 380 218 T 810 210 T 1150 224 L 1150 280 L -50 280 Z" fill="url(#waveGrad1)" />
-    <path class="wave-2" d="M -80 236 Q 200 205 460 234 T 900 220 T 1180 238 L 1180 280 L -80 280 Z" fill="url(#waveGrad2)" />
+    <!-- Top Specular Accent Line -->
+    <rect x="0" y="0" width="1000" height="2" fill="url(#borderSheen)" />
 
-    <!-- Floating Ambient Particles -->
-    <circle class="float-slow" cx="650" cy="52" r="3" fill="#38BDF8" fill-opacity="0.55" />
-    <circle class="float-fast" cx="715" cy="192" r="2.5" fill="#A855F7" fill-opacity="0.6" />
-    <circle class="float-slow" cx="935" cy="64" r="2.5" fill="#22D3EE" fill-opacity="0.5" />
-    <circle class="float-fast" cx="560" cy="40" r="2" fill="#818CF8" fill-opacity="0.45" />
+    <!-- LEFT COLUMN: Editorial Identity -->
+    <!-- Availability Status Pill -->
+    <rect x="46" y="40" width="276" height="28" rx="14" fill="#064E3B" fill-opacity="0.4" stroke="#10B981" stroke-opacity="0.5" stroke-width="1" />
+    <circle class="pulse-ring" cx="62" cy="54" r="4.5" fill="none" stroke="#34D399" stroke-width="1.5" />
+    <circle cx="62" cy="54" r="4" fill="#34D399" />
+    <text x="76" y="58" class="mono pill-label">AVAILABLE FOR HIRE · ECUADOR</text>
 
-    <!-- Right-side Animated Holographic Code Emblem -->
-    <g class="float-slow">
-      <circle cx="830" cy="128" r="76" fill="#0F172A" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="1.5" />
-      <circle class="ring-outer" cx="830" cy="128" r="66" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="28 16 8 16" />
-      <circle class="ring-inner" cx="830" cy="128" r="50" fill="none" stroke="#818CF8" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="18 12" />
-      <circle cx="830" cy="128" r="36" fill="#1E293B" fill-opacity="0.6" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1" />
-      <text x="830" y="139" text-anchor="middle" class="code-symbol">&lt;/&gt;</text>
+    <!-- Display Name -->
+    <text x="46" y="132" class="sans hero-name">Sebastián Ortiz</text>
+
+    <!-- Kinetic Role Subtitle -->
+    <text x="48" y="164" class="mono hero-sub">FRONTEND &amp; FULL-STACK ENGINEER · AI SYSTEMS</text>
+
+    <!-- Clean Value Proposition -->
+    <text x="48" y="198" class="sans hero-desc">Diseño interfaces modernas de alto rendimiento, arquitecturas</text>
+    <text x="48" y="218" class="sans hero-desc">API escalables y sistemas inteligentes de visión por computador.</text>
+
+    <!-- 3 Minimal Metric Tiles -->
+    <g transform="translate(48, 246)">
+      <rect x="0" y="0" width="132" height="50" rx="10" fill="#0F172A" fill-opacity="0.75" stroke="#1E293B" stroke-width="1" />
+      <text x="14" y="23" class="mono stat-val">42+ Repos</text>
+      <text x="14" y="39" class="mono stat-lbl">PUBLIC &amp; PRIVATE</text>
+
+      <rect x="144" y="0" width="152" height="50" rx="10" fill="#0F172A" fill-opacity="0.75" stroke="#1E293B" stroke-width="1" />
+      <text x="158" y="23" class="mono stat-val">UI · API · AI</text>
+      <text x="158" y="39" class="mono stat-lbl">END-TO-END CRAFT</text>
+
+      <rect x="308" y="0" width="142" height="50" rx="10" fill="#0F172A" fill-opacity="0.75" stroke="#1E293B" stroke-width="1" />
+      <text x="322" y="23" class="mono stat-val">UTA · FISEI</text>
+      <text x="322" y="39" class="mono stat-lbl">SOFTWARE ENG.</text>
     </g>
 
-    <!-- Status Pill -->
-    <rect x="48" y="42" width="292" height="28" rx="14" fill="#064E3B" fill-opacity="0.45" stroke="#10B981" stroke-opacity="0.45" stroke-width="1" />
-    <circle class="pulse-dot" cx="64" cy="56" r="4.5" fill="#34D399" />
-    <text x="78" y="60" class="badge-text">OPEN TO WORK • AMBATO, ECUADOR</text>
+    <!-- RIGHT COLUMN: Floating Animated Frontend Workspace -->
+    <!-- Back Layer: Code Editor Window -->
+    <g class="float-ide">
+      <rect x="556" y="36" width="398" height="202" rx="13" fill="url(#glassCard)" stroke="#334155" stroke-opacity="0.75" stroke-width="1.2" />
+      <!-- Header bar -->
+      <path d="M 556 49 Q 556 36 569 36 L 941 36 Q 954 36 954 49 L 954 64 L 556 64 Z" fill="#0F172A" fill-opacity="0.85" />
+      <line x1="556" y1="64" x2="954" y2="64" stroke="#1E293B" stroke-width="1" />
+      <circle cx="574" cy="50" r="4" fill="#EF4444" fill-opacity="0.85" />
+      <circle cx="588" cy="50" r="4" fill="#F59E0B" fill-opacity="0.85" />
+      <circle cx="602" cy="50" r="4" fill="#10B981" fill-opacity="0.85" />
+      <text x="755" y="53.5" text-anchor="middle" class="mono" font-size="10" fill="#64748B">Interface.tsx — TypeScript React</text>
 
-    <!-- Main Name -->
-    <text x="48" y="136" class="title">Sebastián Ortiz</text>
+      <!-- Subtle Laser Scan inside IDE -->
+      <rect class="scan-line" x="557" y="65" width="396" height="2" fill="#38BDF8" fill-opacity="0.35" />
 
-    <!-- Glowing Accent Rule -->
-    <rect x="48" y="154" width="380" height="3" rx="1.5" fill="url(#accentLine)" />
+      <!-- Code Lines -->
+      <text x="572" y="88" class="mono code-line"><tspan class="mut">01  </tspan><tspan class="kw">export const</tspan> <tspan class="fn">Experience</tspan><tspan class="txt"> = () =&gt; (</tspan></text>
+      <text x="572" y="108" class="mono code-line"><tspan class="mut">02  </tspan>  <tspan class="tag">&lt;MotionSurface</tspan> <tspan class="fn">blur</tspan><tspan class="txt">=</tspan><tspan class="str">"xl"</tspan> <tspan class="fn">fps</tspan><tspan class="txt">={60}</tspan><tspan class="tag">&gt;</tspan></text>
+      <text x="572" y="128" class="mono code-line"><tspan class="mut">03  </tspan>    <tspan class="tag">&lt;Architecture</tspan> <tspan class="fn">clean</tspan> <tspan class="fn">scalable</tspan> <tspan class="tag">/&gt;</tspan></text>
+      <text x="572" y="148" class="mono code-line"><tspan class="mut">04  </tspan>    <tspan class="tag">&lt;AIPipeline</tspan> <tspan class="fn">realtime</tspan><tspan class="txt">={</tspan><tspan class="kw">true</tspan><tspan class="txt">}</tspan> <tspan class="tag">/&gt;</tspan></text>
+      <text x="572" y="168" class="mono code-line"><tspan class="mut">05  </tspan>  <tspan class="tag">&lt;/MotionSurface&gt;</tspan></text>
+      <text x="572" y="188" class="mono code-line"><tspan class="mut">06  </tspan><tspan class="txt">);</tspan></text>
+      <rect class="cursor-blink" x="615" y="177" width="7" height="13" rx="1" fill="#38BDF8" />
+    </g>
 
-    <!-- Role Subtitle -->
-    <text x="48" y="186" class="subtitle">SOFTWARE ENGINEERING  •  FULL-STACK  •  AI &amp; VISION</text>
+    <!-- Front Layer: Floating Interactive UI Preview Card -->
+    <g class="float-preview">
+      <rect x="602" y="156" width="328" height="142" rx="14" fill="#0B1120" fill-opacity="0.95" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2" />
+      <rect x="603" y="157" width="326" height="140" rx="13" fill="url(#glassCard)" fill-opacity="0.45" />
 
-    <!-- Subtle Card Border -->
-    <rect x="0.75" y="0.75" width="998.5" height="258.5" rx="15.5" ry="15.5" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.5" />
+      <!-- Mini Card Top Row -->
+      <text x="618" y="179" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#38BDF8">LIVE UI TELEMETRY</text>
+
+      <!-- Animated Toggle Switch -->
+      <rect class="toggle-bg" x="876" y="167" width="36" height="18" rx="9" fill="#0EA5E9" />
+      <circle class="toggle-knob" cx="885" cy="176" r="6.5" fill="#F8FAFC" />
+
+      <!-- Animated Equalizer / Bar Chart -->
+      <rect x="618" y="192" width="102" height="52" rx="8" fill="#090D16" stroke="#1E293B" stroke-width="1" />
+      <rect class="bar1" x="625" y="204" width="10" height="32" rx="2" fill="url(#barGrad)" />
+      <rect class="bar2" x="643" y="204" width="10" height="32" rx="2" fill="url(#barGrad)" />
+      <rect class="bar3" x="661" y="204" width="10" height="32" rx="2" fill="url(#barGrad)" />
+      <rect class="bar4" x="679" y="204" width="10" height="32" rx="2" fill="url(#barGrad)" />
+      <rect class="bar5" x="697" y="204" width="10" height="32" rx="2" fill="url(#barGrad)" />
+
+      <!-- Animated Spline Performance Graph -->
+      <rect x="730" y="192" width="184" height="52" rx="8" fill="#090D16" stroke="#1E293B" stroke-width="1" />
+      <path d="M 740 232 Q 765 204 790 220 T 845 208 T 904 200 L 904 240 L 740 240 Z" fill="url(#sparkArea)" />
+      <path class="spark-path" d="M 740 232 Q 765 204 790 220 T 845 208 T 904 200" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" />
+
+      <!-- Bottom Status Strip -->
+      <circle cx="624" cy="272" r="3.5" fill="#10B981" />
+      <text x="634" y="275.5" class="mono" font-size="10" fill="#CBD5E1">Build Passing</text>
+      <text x="748" y="275.5" class="mono" font-size="10" fill="#64748B">60fps · SVG/CSS</text>
+      <rect x="858" y="261" width="56" height="20" rx="6" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" />
+      <text x="886" y="274.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#38BDF8">READY</text>
+    </g>
+
+    <!-- Outer Crisp Frame -->
+    <rect x="0.75" y="0.75" width="998.5" height="328.5" rx="17.5" ry="17.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
   </g>
 </svg>

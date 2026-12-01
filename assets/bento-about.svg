@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="meterCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="meterIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+    <linearGradient id="meterViolet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <linearGradient id="meterEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif; }
+      .code { font-size: 12.2px; }
+      .ln { fill: #475569; }
+      .kw { fill: #C084FC; }
+      .ty { fill: #F59E0B; }
+      .key { fill: #7DD3FC; }
+      .str { fill: #34D399; }
+      .bool { fill: #F472B6; font-weight: 700; }
+      .tx { fill: #E2E8F0; }
+      .eyebrow { font-size: 10px; font-weight: 700; letter-spacing: 1.8px; fill: #38BDF8; }
+      .lbl { font-size: 11.5px; font-weight: 600; fill: #E2E8F0; }
+      .pct { font-size: 10.5px; font-weight: 700; fill: #94A3B8; }
+      .node-txt { font-size: 10px; font-weight: 700; fill: #F8FAFC; }
+      .node-sub { font-size: 8.5px; fill: #94A3B8; }
+
+      .blink { animation: blinkCur 1s steps(2, start) infinite; }
+      .flow-dash {
+        stroke-dasharray: 6 6;
+        animation: dashMove 1.2s linear infinite;
+      }
+      .glow-node { animation: nodePulse 2.8s ease-in-out infinite; }
+      .m1 { transform-origin: 620px 60px; animation: growBar 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .m2 { transform-origin: 620px 96px; animation: growBar 1.9s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .m3 { transform-origin: 620px 132px; animation: growBar 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      .m4 { transform-origin: 620px 168px; animation: growBar 2.5s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+      @keyframes blinkCur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes dashMove { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+      @keyframes nodePulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes growBar { from { transform: scaleX(0.15); } to { transform: scaleX(1); } }
+    </style>
+  </defs>
+
+  <!-- LEFT BENTO CARD: TypeScript Profile Module -->
+  <g>
+    <rect x="1" y="1" width="582" height="328" rx="16" fill="url(#bCard)" stroke="#1E293B" stroke-width="1.5" />
+    <path d="M 1 17 Q 1 1 17 1 L 567 1 Q 583 1 583 17 L 583 38 L 1 38 Z" fill="#161B22" />
+    <line x1="1" y1="38" x2="583" y2="38" stroke="#1E293B" stroke-width="1" />
+    <circle cx="20" cy="19.5" r="4.5" fill="#EF4444" fill-opacity="0.85" />
+    <circle cx="36" cy="19.5" r="4.5" fill="#F59E0B" fill-opacity="0.85" />
+    <circle cx="52" cy="19.5" r="4.5" fill="#10B981" fill-opacity="0.85" />
+    <text x="292" y="23.5" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">profile.config.ts</text>
+
+    <text x="20" y="68" class="mono code"><tspan class="ln">01  </tspan><tspan class="kw">export const</tspan> <tspan class="tx">sebastian:</tspan> <tspan class="ty">SoftwareEngineer</tspan> <tspan class="tx">= {</tspan></text>
+    <text x="20" y="92" class="mono code"><tspan class="ln">02  </tspan>  <tspan class="key">name</tspan><tspan class="tx">: </tspan><tspan class="str">"Sebastián Ortiz"</tspan><tspan class="tx">,</tspan></text>
+    <text x="20" y="116" class="mono code"><tspan class="ln">03  </tspan>  <tspan class="key">degree</tspan><tspan class="tx">: </tspan><tspan class="str">"Ingeniería en Software — UTA (FISEI)"</tspan><tspan class="tx">,</tspan></text>
+    <text x="20" y="140" class="mono code"><tspan class="ln">04  </tspan>  <tspan class="key">location</tspan><tspan class="tx">: </tspan><tspan class="str">"Ambato, Ecuador (UTC-5)"</tspan><tspan class="tx">,</tspan></text>
+    <text x="20" y="164" class="mono code"><tspan class="ln">05  </tspan>  <tspan class="key">focus</tspan><tspan class="tx">: [</tspan></text>
+    <text x="20" y="188" class="mono code"><tspan class="ln">06  </tspan>    <tspan class="str">"Frontend Architecture &amp; Motion UI"</tspan><tspan class="tx">,</tspan></text>
+    <text x="20" y="212" class="mono code"><tspan class="ln">07  </tspan>    <tspan class="str">"Scalable REST APIs &amp; Microservices"</tspan><tspan class="tx">,</tspan></text>
+    <text x="20" y="236" class="mono code"><tspan class="ln">08  </tspan>    <tspan class="str">"Computer Vision, ML &amp; Embedded IoT"</tspan></text>
+    <text x="20" y="260" class="mono code"><tspan class="ln">09  </tspan>  <tspan class="tx">],</tspan></text>
+    <text x="20" y="284" class="mono code"><tspan class="ln">10  </tspan>  <tspan class="key">openToWork</tspan><tspan class="tx">: </tspan><tspan class="bool">true</tspan></text>
+    <text x="20" y="308" class="mono code"><tspan class="ln">11  </tspan><tspan class="tx">};</tspan></text>
+    <rect class="blink" x="68" y="296" width="8" height="14" rx="1.5" fill="#38BDF8" />
+  </g>
+
+  <!-- TOP-RIGHT BENTO CARD: Core Capabilities -->
+  <g>
+    <rect x="600" y="1" width="399" height="196" rx="16" fill="url(#bCard)" stroke="#1E293B" stroke-width="1.5" />
+    <text x="620" y="29" class="mono eyebrow">CORE CAPABILITIES</text>
+
+    <!-- Bar 1 -->
+    <text x="620" y="54" class="sans lbl">Frontend UI / React &amp; TypeScript</text>
+    <text x="978" y="54" text-anchor="end" class="mono pct">HIGH FOCUS</text>
+    <rect x="620" y="61" width="358" height="7" rx="3.5" fill="#1E293B" />
+    <rect class="m1" x="620" y="61" width="332" height="7" rx="3.5" fill="url(#meterCyan)" />
+
+    <!-- Bar 2 -->
+    <text x="620" y="90" class="sans lbl">Backend APIs / FastAPI &amp; Node.js</text>
+    <text x="978" y="90" text-anchor="end" class="mono pct">PRODUCTION</text>
+    <rect x="620" y="97" width="358" height="7" rx="3.5" fill="#1E293B" />
+    <rect class="m2" x="620" y="97" width="318" height="7" rx="3.5" fill="url(#meterIndigo)" />
+
+    <!-- Bar 3 -->
+    <text x="620" y="126" class="sans lbl">AI, Computer Vision &amp; IoT Systems</text>
+    <text x="978" y="126" text-anchor="end" class="mono pct">APPLIED ML</text>
+    <rect x="620" y="133" width="358" height="7" rx="3.5" fill="#1E293B" />
+    <rect class="m3" x="620" y="133" width="302" height="7" rx="3.5" fill="url(#meterViolet)" />
+
+    <!-- Bar 4 -->
+    <text x="620" y="162" class="sans lbl">Docker, SQL/NoSQL &amp; Cloud CI/CD</text>
+    <text x="978" y="162" text-anchor="end" class="mono pct">WORKFLOW</text>
+    <rect x="620" y="169" width="358" height="7" rx="3.5" fill="#1E293B" />
+    <rect class="m4" x="620" y="169" width="290" height="7" rx="3.5" fill="url(#meterEmerald)" />
+  </g>
+
+  <!-- BOTTOM-RIGHT BENTO CARD: Animated Data-Flow Pipeline -->
+  <g>
+    <rect x="600" y="213" width="399" height="116" rx="16" fill="url(#bCard)" stroke="#1E293B" stroke-width="1.5" />
+    <text x="620" y="239" class="mono eyebrow">END-TO-END DELIVERY FLOW</text>
+
+    <!-- Connecting Animated Dashed Lines -->
+    <line class="flow-dash" x1="712" y1="282" x2="754" y2="282" stroke="#38BDF8" stroke-width="2" />
+    <line class="flow-dash" x1="846" y1="282" x2="888" y2="282" stroke="#818CF8" stroke-width="2" />
+
+    <!-- Moving Data Packets -->
+    <circle r="3.5" fill="#38BDF8">
+      <animateMotion dur="1.6s" repeatCount="indefinite" path="M 712 282 L 754 282" />
+    </circle>
+    <circle r="3.5" fill="#C084FC">
+      <animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite" path="M 846 282 L 888 282" />
+    </circle>
+
+    <!-- Node 1: UI -->
+    <rect x="620" y="256" width="92" height="52" rx="10" fill="#111827" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2" class="glow-node" />
+    <text x="666" y="279" text-anchor="middle" class="mono node-txt">CLIENT UI</text>
+    <text x="666" y="294" text-anchor="middle" class="mono node-sub">React · TS</text>
+
+    <!-- Node 2: API -->
+    <rect x="754" y="256" width="92" height="52" rx="10" fill="#111827" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1.2" class="glow-node" />
+    <text x="800" y="279" text-anchor="middle" class="mono node-txt">CORE API</text>
+    <text x="800" y="294" text-anchor="middle" class="mono node-sub">FastAPI · Node</text>
+
+    <!-- Node 3: AI/DB -->
+    <rect x="888" y="256" width="92" height="52" rx="10" fill="#111827" stroke="#34D399" stroke-opacity="0.65" stroke-width="1.2" class="glow-node" />
+    <text x="934" y="279" text-anchor="middle" class="mono node-txt">DATA &amp; AI</text>
+    <text x="934" y="294" text-anchor="middle" class="mono node-sub">SQL · CV · IoT</text>
+  </g>
+</svg>
