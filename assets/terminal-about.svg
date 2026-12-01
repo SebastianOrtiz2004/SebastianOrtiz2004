@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="100%" height="100%">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+    <linearGradient id="headerBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <style>
+      .mono {
+        font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace;
+        font-size: 13.5px;
+      }
+      .title-bar {
+        font-family: 'Segoe UI', -apple-system, Roboto, sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        fill: #94A3B8;
+      }
+      .prompt { fill: #38BDF8; font-weight: 700; }
+      .cmd { fill: #E2E8F0; }
+      .brace { fill: #94A3B8; }
+      .key { fill: #7DD3FC; }
+      .str { fill: #A7F3D0; }
+      .bool { fill: #F472B6; font-weight: 700; }
+      .punct { fill: #64748B; }
+      .cursor {
+        fill: #38BDF8;
+        animation: blink 1.1s steps(2, start) infinite;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Window -->
+  <rect x="1" y="1" width="898" height="308" rx="14" fill="url(#termBg)" stroke="#30363D" stroke-width="1.5" />
+
+  <!-- Top Bar -->
+  <path d="M 1 15 Q 1 1 15 1 L 885 1 Q 899 1 899 15 L 899 38 L 1 38 Z" fill="url(#headerBar)" />
+  <line x1="1" y1="38" x2="899" y2="38" stroke="#30363D" stroke-width="1" />
+
+  <!-- Window Dots -->
+  <circle cx="22" cy="19.5" r="5.5" fill="#FF5F56" />
+  <circle cx="42" cy="19.5" r="5.5" fill="#FFBD2E" />
+  <circle cx="62" cy="19.5" r="5.5" fill="#27C93F" />
+
+  <!-- Window Title -->
+  <text x="450" y="24" text-anchor="middle" class="title-bar">sebastian@uta: ~/portfolio — zsh</text>
+
+  <!-- Prompt Line -->
+  <text x="26" y="66" class="mono">
+    <tspan class="prompt">❯ </tspan><tspan class="cmd">cat developer_profile.json</tspan>
+  </text>
+
+  <!-- JSON Content -->
+  <text x="26" y="92" class="mono"><tspan class="brace">{</tspan></text>
+
+  <text x="48" y="116" class="mono">
+    <tspan class="key">"nombre"</tspan><tspan class="punct">: </tspan><tspan class="str">"Sebastián Ortiz"</tspan><tspan class="punct">,</tspan>
+  </text>
+
+  <text x="48" y="140" class="mono">
+    <tspan class="key">"rol"</tspan><tspan class="punct">: </tspan><tspan class="str">"Estudiante de Ingeniería en Software &amp; Desarrollador Full-Stack"</tspan><tspan class="punct">,</tspan>
+  </text>
+
+  <text x="48" y="164" class="mono">
+    <tspan class="key">"universidad"</tspan><tspan class="punct">: </tspan><tspan class="str">"Universidad Técnica de Ambato (FISEI)"</tspan><tspan class="punct">,</tspan>
+  </text>
+
+  <text x="48" y="188" class="mono">
+    <tspan class="key">"especialidades"</tspan><tspan class="punct">: [</tspan><tspan class="str">"APIs &amp; Backend"</tspan><tspan class="punct">, </tspan><tspan class="str">"Web Full-Stack"</tspan><tspan class="punct">, </tspan><tspan class="str">"IA &amp; Visión por Computador"</tspan><tspan class="punct">, </tspan><tspan class="str">"IoT"</tspan><tspan class="punct">],</tspan>
+  </text>
+
+  <text x="48" y="212" class="mono">
+    <tspan class="key">"arquitectura"</tspan><tspan class="punct">: [</tspan><tspan class="str">"Patrones de Diseño"</tspan><tspan class="punct">, </tspan><tspan class="str">"REST / SOA"</tspan><tspan class="punct">, </tspan><tspan class="str">"Docker"</tspan><tspan class="punct">, </tspan><tspan class="str">"CI/CD"</tspan><tspan class="punct">],</tspan>
+  </text>
+
+  <text x="48" y="236" class="mono">
+    <tspan class="key">"disponible_para_oportunidades"</tspan><tspan class="punct">: </tspan><tspan class="bool">true</tspan>
+  </text>
+
+  <text x="26" y="260" class="mono"><tspan class="brace">}</tspan></text>
+
+  <!-- Active Cursor Line -->
+  <text x="26" y="290" class="mono"><tspan class="prompt">❯ </tspan></text>
+  <rect x="44" y="277" width="9" height="16" rx="1.5" class="cursor" />
+</svg>

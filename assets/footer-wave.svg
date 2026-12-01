@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 135" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+    <linearGradient id="fWave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="fWave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.18" />
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="1000" height="135" rx="14" ry="14" />
+    </clipPath>
+    <style>
+      .cta {
+        font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+        fill: #F8FAFC;
+      }
+      .sub {
+        font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
+        font-size: 12.5px;
+        fill: #94A3B8;
+        letter-spacing: 1px;
+      }
+      .fw1 { animation: shift1 10s ease-in-out infinite alternate; }
+      .fw2 { animation: shift2 13s ease-in-out infinite alternate; }
+      @keyframes shift1 {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-50px); }
+      }
+      @keyframes shift2 {
+        0% { transform: translateX(-45px); }
+        100% { transform: translateX(25px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#fClip)">
+    <rect width="1000" height="135" fill="url(#fBg)" />
+    <path class="fw1" d="M -60 40 Q 200 5 460 38 T 940 28 T 1180 42 L 1180 0 L -60 0 Z" fill="url(#fWave1)" />
+    <path class="fw2" d="M -80 28 Q 220 55 500 22 T 960 36 T 1180 24 L 1180 0 L -80 0 Z" fill="url(#fWave2)" />
+
+    <text x="500" y="76" text-anchor="middle" class="cta">¿Buscas un desarrollador con ganas de construir impacto real?</text>
+    <text x="500" y="104" text-anchor="middle" class="sub">¡CONECTEMOS Y CREEMOS SOFTWARE EXTRAORDINARIO!  •  SEBASTIÁN ORTIZ</text>
+
+    <rect x="0.75" y="0.75" width="998.5" height="133.5" rx="13.5" ry="13.5" fill="none" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5" />
+  </g>
+</svg>
